@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/HP/Downloads/EDUNET.html#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JANAMALA SRAVANTHI Portfolio</title>
+    <link rel="stylesheet" href="./JANAMALA SRAVANTHI Portfolio_files/all.min.css">
+    <script src="./JANAMALA SRAVANTHI Portfolio_files/gsap.min.js.download"></script>
+    <script src="./JANAMALA SRAVANTHI Portfolio_files/ScrollTrigger.min.js.download"></script>
+    <style>
+        body {
+            background-color: #0e1b2a;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: #1a2b40;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 188, 212, 0.2);
+        }
+
+        header h1 {
+            color: #00bcd4;
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            transition: background-color 0.3s, color 0.3s;
+            border-radius: 5px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #00bcd4;
+            color: #0e1b2a;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 90vh;
+            padding: 2rem;
+            background: linear-gradient(135deg, #0e1b2a 0%, #1a2b40 100%);
+        }
+
+        .intro {
+            max-width: 50%;
+            text-align: left;
+        }
+
+        .intro h2 {
+            font-size: 2.5rem;
+            color: #00bcd4;
+            animation: floatName 3s ease-in-out infinite;
+            margin-bottom: 1rem;
+        }
+
+        @keyframes floatName {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .intro p {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .profile-image {
+            border: 5px solid #00bcd4;
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0, 188, 212, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 10px 30px rgba(0, 188, 212, 0.3); }
+            50% { box-shadow: 0 10px 40px rgba(0, 188, 212, 0.5); }
+            100% { box-shadow: 0 10px 30px rgba(0, 188, 212, 0.3); }
+        }
+
+        .social-icons {
+            margin-top: 1rem;
+        }
+
+        .social-icons a {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin: 0 0.5rem;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #00bcd4;
+            transform: scale(1.2);
+        }
+
+        section {
+            padding: 3rem 2rem;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            color: #00bcd4;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #00bcd4;
+            margin: 0.5rem auto;
+            border-radius: 2px;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            text-align: left;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background-color: #1a2b40;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 188, 212, 0.2);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+
+        .project-card h3 {
+            color: #00bcd4;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: #00bcd4;
+            text-decoration: none;
+            border: 1px solid #00bcd4;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .project-card a:hover {
+            background-color: #00bcd4;
+            color: #0e1b2a;
+        }
+
+        .skills-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            background-color: #1a2b40;
+            padding: 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            min-width: 150px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .skill-item:hover, .skill-item.active {
+            background-color: #00bcd4;
+            color: #0e1b2a;
+            transform: scale(1.05);
+        }
+
+        .skill-item i {
+            font-size: 2rem;
+            margin-right: 0.5rem;
+            color: #00bcd4;
+        }
+
+        .skill-item.active i {
+            color: #0e1b2a;
+        }
+
+        .skill-item span {
+            font-weight: bold;
+        }
+
+        #skillInfo {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 1rem;
+            background-color: #1a2b40;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .certificates {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .certificate-card {
+            border: 3px solid #1a2b40;
+            padding: 1rem;
+            border-radius: 10px;
+            transition: all 0.3s;
+            cursor: pointer;
+            max-width: 200px;
+        }
+
+        .certificate-card:hover, .certificate-card.active {
+            border-color: #00bcd4;
+            transform: scale(1.05);
+        }
+
+        .certificate-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        #contactForm {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        #contactForm input, #contactForm textarea {
+            width: 100%;
+            max-width: 300px;
+            padding: 0.8rem;
+            border-radius: 5px;
+            border: 1px solid #00bcd4;
+            background-color: #1a2b40;
+            color: #ffffff;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        #contactForm input:focus, #contactForm textarea:focus {
+            border-color: #0288a7;
+        }
+
+        #contactForm button {
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 5px;
+            background-color: #00bcd4;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+
+        #contactForm button:hover {
+            background-color: #0288a7;
+        }
+
+        footer {
+            background-color: #1a2b40;
+            padding: 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                height: auto;
+                padding: 1rem;
+            }
+
+            .intro {
+                max-width: 100%;
+                margin-bottom: 2rem;
+            }
+
+            .intro h2 {
+                font-size: 2rem;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #contactForm input, #contactForm textarea {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>JANAMALA SRAVANTHI</h1>
+        <nav>
+            <ul>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#home" class="active">Home</a></li>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#about">About</a></li>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#skills">Skills</a></li>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#projects">Projects</a></li>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#certificates">Certificates</a></li>
+                <li><a href="file:///C:/Users/HP/Downloads/EDUNET.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="intro">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Aspiring Software Engineer | Data Science Enthusiast | Passionate about turning data into insights and building scalable applications.</p>
+            <div class="social-icons">
+                <a href="https://github.com/SravanthiJanamala" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/sravanthi-janamala" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="file:///C:/Users/HP/Downloads/janamalasravanthi9s@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <img src="./JANAMALA SRAVANTHI Portfolio_files/Snapchat-1035979807.jpg" alt="Profile Image" class="profile-image">
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                Hello! I’m Janamala Sravanthi, an MCA student passionate about Full Stack Web Development, Data Science, and Cybersecurity. I enjoy turning ideas into interactive, efficient, and real-world solutions using HTML, CSS, JavaScript, Python, and R. I love learning new technologies, building projects that showcase creativity and problem-solving, and continuously improving my skills to stay ahead in the ever-evolving tech world. When I’m not coding, I explore tech trends, participate in challenges, and aim to create projects that make a meaningful impact.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item" data-skill="Python">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+            </div>
+            <div class="skill-item" data-skill="SQL">
+                <i class="fas fa-database"></i>
+                <span>SQL</span>
+            </div>
+            <div class="skill-item" data-skill="HTML">
+                <i class="fab fa-html5"></i>
+                <span>HTML</span>
+            </div>
+            <div class="skill-item" data-skill="CSS">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS</span>
+            </div>
+            <div class="skill-item" data-skill="Machine Learning">
+                <i class="fas fa-brain"></i>
+                <span>Machine Learning</span>
+            </div>
+        </div>
+        <div id="skillInfo">Click on a skill to learn more about my expertise in it.</div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/OIP.lVO6pah46kCuIazZrOFiagHaE8" alt="Interior Designs">
+                <h3>Interior Designs</h3>
+                <p>A modern and creative interior design project showcasing innovative layouts, color schemes, and functional spaces. This project highlights my ability to combine aesthetics with practicality to create visually appealing and comfortable environments.</p>
+                <a href="https://github.com/SravanthiJanamala" target="_blank">View on GitHub</a>
+                <a href="file:///C:/Users/HP/Downloads/Interior%20Design.html">View Project</a>
+            </div>
+           
+            <div class="project-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/spring-flowers-blue-crocuses-drops-water-backgro-background-tracks-rain-113784722.jpg" alt="Flower Shop Project">
+                <h3>Flowers Shop</h3>
+                <p>🌸 A simple and elegant flower shop website showcasing collections with easy navigation. Users can explore categories, view details, and connect for purchases, making the shopping experience smooth and delightful.</p>
+                <a href="https://github.com/SravanthiJanamala" target="_blank">View on GitHub</a>
+                <a href="file:///C:/Users/HP/OneDrive/Documents/task-2.html">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates">
+        <h2>Certificates</h2>
+        <div class="certificates">
+            <div class="certificate-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/WhatsApp Image 2025-09-26 at 11.13.12 AM (1).jpeg" alt="Frontend Internship Certificate">
+            </div>
+            <div class="certificate-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/WhatsApp Image 2025-09-26 at 11.13.12 AM.jpeg" alt="Full Stack Web Development Internship Certificate">
+            </div>
+            <div class="certificate-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/WhatsApp Image 2025-09-26 at 11.13.12 AM (3).jpeg" alt="Artifical Intelligence Certificate">
+            </div>
+            <div class="certificate-card">
+                <img src="./JANAMALA SRAVANTHI Portfolio_files/WhatsApp Image 2025-09-26 at 11.13.13 AM.jpeg" alt="Generative AI Certificate">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required="">
+            <input type="email" placeholder="Your Email" required="">
+            <textarea placeholder="Your Message" rows="5" required=""></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Janamala Sravanthi | Portfolio Website</p>
+    </footer>
+
+    <script>
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your message has been sent. I\'ll get back to you soon.');
+            e.target.reset();
+        });
+
+        // Skills Interactivity
+        const skillItems = document.querySelectorAll('.skill-item');
+        const skillInfo = document.getElementById('skillInfo');
+        const skillDescriptions = {
+            'Python': 'Python is my go-to language for data analysis, automation, web development, and machine learning projects. Proficient in libraries like Pandas, NumPy, Scikit-learn, and TensorFlow.',
+            'SQL': 'Skilled in SQL for database design, querying, and optimization using tools like MySQL and PostgreSQL to handle large datasets efficiently.',
+            'HTML': 'Expert in HTML5 for creating semantic, accessible web structures, ensuring cross-browser compatibility and SEO-friendly markup.',
+            'CSS': 'Advanced CSS3 knowledge including Flexbox, Grid, and animations to build responsive and visually appealing layouts.',
+            'Machine Learning': 'Experienced in building machine learning models for predictive analytics, classification, and clustering tasks.'
+        };
+
+        skillItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const skill = item.getAttribute('data-skill');
+                skillInfo.textContent = skillDescriptions[skill] || 'Details coming soon!';
+                
+                skillItems.forEach(i => i.classList.remove('active'));
+                item.classList.add('active');
+            });
+        });
+    </script>
+
+
+</body></html>
